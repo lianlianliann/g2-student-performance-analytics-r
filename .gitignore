@@ -1,0 +1,18 @@
+# RStudio & R session artifacts
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary R build / knit artifacts
+*.log
+*.aux
+*.out
+*.toc
+~$*.docx
