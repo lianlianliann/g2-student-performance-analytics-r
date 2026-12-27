@@ -49,6 +49,6 @@ A menu-driven **Student Performance & Academic Analytics System** built from scr
    source("main.R")
    ```
 
-## Team Merge Log
+## Team Merge Log and Module Contributions
 
 - `main`: Initialized Group 2 RStudio project scaffold, 10-column data model (`R/01_data_model.R`), and interactive menu controller (`main.R`) — Lian Luigi Paredes (`ParedesLian`).
